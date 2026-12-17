@@ -1,0 +1,50 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--a:#64e4f3;--line:#ffffff29;background:#080f16;color:#f5f8fb;font-family:Arial,Helvetica,sans-serif;scroll-behavior:smooth}
+body,h1,h2,p{margin:0}
+.wrap{width:min(86%,1300px);margin:auto}
+a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}
+button{padding:0;background:none;border:none}
+a:hover,button:hover,summary:hover{color:var(--a)}
+:focus-visible{outline:3px solid var(--a);outline-offset:4px}
+header{background:#080f16;border-bottom:1px solid var(--line)}
+.bar,nav,.logo,.buttons,.buttons>*,.eyebrow,.preview,.preview>div,.choices,.pause{display:flex;align-items:center}
+.bar,.preview{justify-content:space-between}
+.bar{height:80px}
+.logo{font-size:1.33rem;font-weight:900;letter-spacing:-.055em;white-space:nowrap}
+.logo img{width:39px;margin-right:10px}.logo b{margin-left:5px;color:var(--a)}
+nav{gap:clamp(20px,3vw,56px);font-size:.96rem}
+.contact,.buttons>*,.choices,.pause{border:1px solid #ffffff50;border-radius:9px}
+.contact{padding:11px 22px}
+.hero{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:clamp(610px,83svh,940px);background:#06101c url(plaza.jpg) center 58% / cover;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero:before,canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hero:before{content:"";background:linear-gradient(90deg,#030910db,transparent 77%),linear-gradient(0deg,#030a11d9,transparent 34%)}
+.intro{padding:88px 0 72px}
+.eyebrow,.tag{font-size:.82rem;letter-spacing:.16em;font-weight:bold;color:var(--a);gap:11px}
+h1{font-size:clamp(4.9rem,8.4vw,9rem);line-height:.91;letter-spacing:-.074em;margin:25px 0 27px}
+h1 span{display:block;color:var(--a)}
+p{color:#b9c9d5;line-height:1.6;font-size:1.08rem}
+.intro p{color:#dbe5ed;max-width:480px;font-size:clamp(1.08rem,1.45vw,1.32rem);text-wrap:pretty}
+.buttons{gap:14px;margin-top:34px}
+.buttons>*{height:53px;padding:0 24px;font-weight:600;gap:11px;background:#0710199c}
+.buttons .cta{background:var(--a);color:#03151a;border-color:var(--a)}.cta:hover{background:#baf8ff}
+.preview{margin:0 auto 38px}.preview>div{gap:20px}.tag{color:#e2ebf0;letter-spacing:.04em;font-weight:400;font-size:.9rem}
+.choices,.pause{background:#060f18bf;backdrop-filter:blur(10px);padding:4px}
+.choices button{padding:9px 18px;font-size:.9rem;color:#d4e2ed;border-radius:6px}
+.choices button[aria-pressed=true]{background:#64e4f325;color:var(--a);box-shadow:inset 0 0 0 1px #64e4f350}
+.pause{width:44px;height:44px;justify-content:center;border-radius:50%}
+.grid{padding:100px 0;display:grid;grid-template-columns:41% 51%;justify-content:space-between}
+h2{font-size:clamp(2rem,3.35vw,3.8rem);letter-spacing:-.055em;margin:20px 0}
+.grid>div:first-child p{max-width:380px}
+.text{display:inline-block;color:var(--a);margin-top:25px;text-decoration:underline;text-underline-offset:6px}
+details,footer{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;list-style:none;padding:23px 0;font-size:1.28rem;font-weight:600;letter-spacing:-.025em}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:1.5rem;color:var(--a);font-weight:400}details[open] summary:after{content:'−'}
+details p{padding:0 24px 25px 0}
+footer{color:#aec1cf}small,footer a{font-size:.9rem}
+@media(max-width:750px){
+.wrap{width:89%}.grid{display:block;padding:65px 0}.list{margin-top:40px}.bar{height:69px}.logo{font-size:1.05rem}.logo img{width:28px;margin-right:6px}nav{font-size:.88rem;gap:17px}nav a:first-child{display:none}.contact{padding:8px 12px}
+.hero{background-position:66% center;min-height:calc(93svh - 69px)}.hero:before{background:linear-gradient(90deg,#030912ca,#03091233),linear-gradient(0deg,#040c15c9,transparent 42%)}
+h1{font-size:clamp(4rem,17vw,6.2rem)}.intro{padding:80px 0}.preview>div{align-items:flex-start;flex-direction:column;gap:10px}.preview{align-items:end;margin-bottom:28px}.buttons{gap:9px}.buttons>*{font-size:.9rem;height:49px;padding:0 14px;gap:7px}.choices button{padding:9px 13px}}
+@media(max-width:370px){.buttons>*{padding:0 9px;font-size:.83rem}nav{gap:10px}.logo{font-size:.95rem}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}

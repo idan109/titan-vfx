@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nimbus Rain Pro — Titan VFX</title><meta name="description" content="Explore Nimbus Rain Pro by Titan VFX. Rain, puddles and storm effects for Unity 6.6 URP. Listen to the rain loop and read the setup guide."><link rel="icon" href="mark.svg"><link rel="stylesheet" href="main.css"></head>
+<body>
+<header><div class="wrap bar"><a class="logo" href="./"><img src="mark.svg" alt="">TITAN <b>VFX</b></a><nav><a href="#features">Features</a><a href="NimbusRainPro-UserGuide.pdf">User guide</a><a class="contact" href="contact.html">Contact</a></nav></div></header>
+<main>
+<section class="hero" aria-label="Nimbus Rain Pro">
+<canvas aria-hidden="true"></canvas>
+<div class="wrap intro">
+<div class="eyebrow"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2 22 7.4V17L12 22 2 17V7.4ZM2 7.4 12 13l10-5.6M12 13v9M12 2v6"/></svg> UNITY 6.6 &nbsp; / &nbsp; URP</div>
+<h1>Nimbus <span>Rain Pro</span></h1>
+<p>Bring rain to your Unity scenes, from a light drizzle on the lens to a thunderstorm over wet pavement.</p>
+<div class="buttons"><a class="cta" href="#features">Explore features</a>
+<button id="listen" aria-pressed="false"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M2 10v4M7 6v12M12 2v20M17 7v10M22 9v6"/></svg><span>Listen to rain</span></button></div>
+<audio loop preload="none" src="rain.wav"></audio>
+</div>
+<div class="wrap preview"><div><span class="tag">Browser preview</span><div class="choices" aria-label="Rain intensity" role="group"><button>Drizzle</button><button>Steady</button><button>Storm</button></div></div><button class="pause" aria-label="Pause rain animation"><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor"><path d="M4 2h3v14H4zm7 0h3v14h-3z"/></svg></button></div>
+</section>
+<section class="wrap grid" id="features">
+<div><div class="eyebrow">INSIDE NIMBUS</div><h2>Weather controls</h2><p>Choose a preset in the Inspector or trigger a weather change from C#.</p><a class="text" href="NimbusRainPro-UserGuide.pdf">Read the setup guide (PDF)</a></div>
+<div class="list">
+<details open><summary>Rain &amp; wind</summary><p>Set the speed, width and direction of falling drops. Blend between Clear, Drizzle, Steady and Storm to match a change in the scene.</p></details>
+<details><summary>Wet surfaces &amp; puddles</summary><p>Control how quickly pavement darkens and dries. Paint a mask for puddles and use reflection probes or optional screen-space reflections.</p></details>
+<details><summary>Lens droplets &amp; shelter</summary><p>Use 3D colliders to block rain. Move the camera under a roof to let droplets fade from the lens and hear the rain soften.</p></details>
+<details><summary>Mist, lightning &amp; thunder</summary><p>Set the height of the mist and let wind carry it through the scene. Enable optional branching flashes with delayed thunder for heavy storms.</p></details>
+<details><summary>Compatibility &amp; setup</summary><p>Designed for Unity 6.6 URP on desktop with a single perspective camera. Enable Depth Texture for mist and Opaque Texture for lens refraction. Screen reflections use both. Choose from four quality levels with optional compute acceleration.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap bar"><small>© 2026 Titan VFX</small><a href="contact.html">Contact &amp; support</a></div></footer>
+<script src="weather.js"></script></body></html>
